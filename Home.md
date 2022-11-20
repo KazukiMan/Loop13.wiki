@@ -34,30 +34,30 @@
 * 地图生成：water bubbles
 
 ##### `file_name = ic2.ini`
-[145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
+* [145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
 
-[161] `euPerChunk = 10.0` (区块加载器能量消耗：1 -> 10，为默认的10倍，单位EU/(chunk * tick))
+* [161] `euPerChunk = 10.0` (区块加载器能量消耗：1 -> 10，为默认的10倍，单位EU/(chunk * tick))
 
-[196] `steam = 1.2` (蒸汽动能发生提供能量：1 -> 1.2，为默认的1.2倍)
+* [196] `steam = 1.2` (蒸汽动能发生提供能量：1 -> 1.2，为默认的1.2倍)
 
-[268] `volume = 0.25`(默认ic2设备音量：1 -> 0.25，为默认的0.25倍，调小了默认音量)
+* [268] `volume = 0.25`(默认ic2设备音量：1 -> 0.25，为默认的0.25倍，调小了默认音量)
 
 #### 102 - The_Lost_Cities(失落城市)_2.0.22.jar
 
 #### 103 - Lost_Souls(失落灵魂)_.jar
 ##### `file_name = lostsouls.cfg`
 
-[57] S:messageBuildingCleared=我们安全了，暂时的！
+* [57] `S:messageBuildingCleared=我们安全了，暂时的！`
 
-[60] S:messageBuildingHalfway=四个已经死了俩了
+* [60] `S:messageBuildingHalfway=四个已经死了俩了`
 
-[63] S:messageBuildingHaunted=他们来了～～～～～～～～～
+* [63] `S:messageBuildingHaunted=他们来了～～～～～～～～～`
 
-[66] S:messageUnsafeBuilding=不许偷鸡！
+* [66] `S:messageUnsafeBuilding=不许偷鸡！`
 
-[78] S:minSpawnDistance=4.0 (8.0 -> 4.0)
+* [78] `S:minSpawnDistance=4.0 (8.0 -> 4.0)`
 
-[93][100][107][108][109][114][121][128] （删除）
+* [93][100][107][108][109][114][121][128] `（删除）`
 
 #### 104 - Scape_and_Run:Parasites(寄生虫)_1.9.6.jar
 
