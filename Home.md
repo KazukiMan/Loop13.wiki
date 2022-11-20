@@ -31,7 +31,7 @@
 
 #### 101 - industrialcraft2(工业2)_2.8.188-ex112.jar
 
-* 地图生成：water bubbles
+* 地图生成 使用：waterbubbles
 
 ##### `file_name = ic2.ini`
 * [145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
