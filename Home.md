@@ -14,7 +14,9 @@
 
 * 火焰蔓延：开启
 
-* 
+* 死亡掉落：开启
+
+* 昼夜循环：关闭 - 永夜
 
 #### 001 - forge_.jar
 
@@ -22,17 +24,44 @@
 
 * 枪械4S店 交易列表
 
-* 炼金术 交易列表
+* 炼金术 交换列表
 
 
 ## 1 - 核心mod
 
-#### 101 - industrialcraft2(工业2)_.jar
-#### 102 - The_Lost_Cities(失落城市)_.jar
+#### 101 - industrialcraft2(工业2)_2.8.188-ex112.jar
+
+* 地图生成：water bubbles
+
+##### `file_name = ic2.ini`
+[145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
+
+[161] `euPerChunk = 10.0` (区块加载器能量消耗：1 -> 10，为默认的10倍，单位EU/(chunk * tick))
+
+[196] `steam = 1.2` (蒸汽动能发生提供能量：1 -> 1.2，为默认的1.2倍)
+
+[268] `volume = 0.25`(默认ic2设备音量：1 -> 0.25，为默认的0.25倍，调小了默认音量)
+
+#### 102 - The_Lost_Cities(失落城市)_2.0.22.jar
+
 #### 103 - Lost_Souls(失落灵魂)_.jar
-#### 104 - Scape_and_Run:Parasites(寄生虫)_.jar
-#### 105 - Resident_Evil_8(生化危机)_.jar
-#### 106 - 7_Days_to_Mine(七日杀)_.jar
+##### `file_name = lostsouls.cfg`
+
+[57] S:messageBuildingCleared=我们安全了，暂时的！
+
+[60] S:messageBuildingHalfway=四个已经死了俩了
+
+[63] S:messageBuildingHaunted=他们来了～～～～～～～～～
+
+[66] S:messageUnsafeBuilding=不许偷鸡！
+
+[78] S:minSpawnDistance=4.0 (8.0 -> 4.0)
+
+[93][100][107][108][109][114][121][128] （删除）
+
+#### 104 - Scape_and_Run:Parasites(寄生虫)_1.9.6.jar
+
+#### 105 - Resident_Evil_8(生化危机)_2.1.jar
 
 ## 2 - 主要mod
 ### 20 - 玩家增强
