@@ -44,6 +44,10 @@
 
 #### 102 - The_Lost_Cities(失落城市)_2.0.22.jar
 
+* 使用 waterbubbles 生成世界地形
+
+* 修改箱子战利品如下
+
 #### 103 - Lost_Souls(失落灵魂)_.jar
 ##### `file_name = lostsouls.cfg`
 
@@ -63,21 +67,34 @@
 
 #### 105 - Resident_Evil_8(生化危机)_2.1.jar
 
+* 取消了生化危机中所有枪械和子弹的合成
+
 ## 2 - 主要mod
 ### 20 - 玩家增强
 #### 201 - Portal_Gun(传送枪)_.jar
 #### 202 - MrCrayfish'sGun(枪械模组)_.jar
+
+* 取消了所有枪械、子弹的合成
+
 #### 203 - LootBags(史诗垃圾袋)_.jar
+
+* 修改了战利品袋的掉落概率，不同的袋子掉落物品如下
+
 ### 21 - 玩家削弱
 #### 211 - levelhearts(等级血量)_.jar
+
+* level heart 血量如下
+
+* 死亡血量消失
+
+* 
+
 #### 212 - HungerOverhaul(饥饿改革)_.jar
 #### 213 - SpiceOfLife(食物限制)_.jar
 ### 22 - 世界增强
-#### 221 - ToxicRain(酸雨)_.jar
+#### 221 - deadlyworld(致命世界)_.jar
 #### 222 - HardcoreDarkness(真实黑夜)_.jar
 #### 223 - RealisticTorches(真实火把)_.jar
-#### 224 - deadlyworld(致命世界)_.jar
-#### 225 - RoguelikeDungeons(地牢mod)_.jar
 ### 23 - 怪物增强
 #### 231 - InfernalMobs(精英怪)_.jar
 #### 232 - ZombieAwareness(僵尸意志)_.jar
