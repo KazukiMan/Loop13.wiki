@@ -96,6 +96,15 @@
 
 * [112-381] `（删除）`
 
+##### `lootbags.cfg`
+
+* [31] `B:"Disable Opener Recipe"=true` (false -> true) 
+
+* [34] `B:"Disable Recycler Recipe"=true` (false -> true) 
+
+* [37] `B:"Disable Storage Recipe"=true` (false -> true) 
+
+* [40] `B:"Limit bag drop to one bag per death"=true` (false -> true) 
 ### 21 - 玩家削弱
 #### 211 - levelhearts(等级血量)_2.4.0.jar
 
