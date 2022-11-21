@@ -57,7 +57,7 @@
 
 * [66] `S:messageUnsafeBuilding=不许偷鸡！`
 
-* [78] `S:minSpawnDistance=4.0 (8.0 -> 4.0)`
+* [78] `S:minSpawnDistance=4.0`(8.0 -> 4.0)
 
 * [93][100][107][108][109][114][121][128] `（删除）`
 
@@ -76,7 +76,25 @@
 
 #### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar
 
-* 修改了战利品袋的掉落概率，不同的袋子掉落物品如下
+##### `Lootbags_BagConfig.cfg`
+
+* [5] `$BAGTEXTUNOPENED:$AQUA:笑死，掉落了一袋垃圾`
+
+* [6] `$BAGTEXTOPENED:都说了这是一袋垃圾`
+
+* [27] `$BAGTEXTUNOPENED:$AQUA:消灭感染，一次一包垃圾`
+    
+* [28] `$BAGTEXTOPENED:也有可能这垃圾袋里装了两发子弹`
+
+* [49] `$BAGTEXTUNOPENED:$AQUA:谁说垃圾袋里不能遗弃两把枪的？`
+
+* [50] `$BAGTEXTOPENED:单抽大法好，入教保平安`
+
+* [71] `$BAGTEXTUNOPENED:$AQUA:您的好友「史诗垃圾袋」已上线`
+
+* [72] `$BAGTEXTOPENED:所以「史诗垃圾袋」到底是干垃圾还是湿垃圾`
+
+* [112-381] `（删除）`
 
 ### 21 - 玩家削弱
 #### 211 - levelhearts(等级血量)_2.4.0.jar
@@ -115,7 +133,15 @@
 #### 405 - FTBQuests(任务系统)_.jar
 
 ## 5 - 前置mod
+#### 501 - iChunUtil(201前置)_7.2.2.jar
+#### 502 - Obfuscate(202前置)_0.4.2.jar
+#### 503 - applecore(212/213前置)_3.4.0.jar
+#### 504 - coroutil(232前置)_1.2.37.jar
 #### 501 - NotEnoughItems(NEI)_.jar
+
+
+
+
 
 
 
