@@ -31,8 +31,6 @@
 
 #### 101 - industrialcraft2(工业2)_2.8.188-ex112.jar
 
-* 地图生成 使用：waterbubbles
-
 ##### `file_name = ic2.ini`
 * [145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
 
@@ -71,34 +69,32 @@
 
 ## 2 - 主要mod
 ### 20 - 玩家增强
-#### 201 - Portal_Gun(传送枪)_.jar
-#### 202 - MrCrayfish'sGun(枪械模组)_.jar
+#### 201 - Portal_Gun(传送枪)_7.1.0.jar
+#### 202 - MrCrayfish'sGun(枪械模组)_0.15.3.jar
 
 * 取消了所有枪械、子弹的合成
 
-#### 203 - LootBags(史诗垃圾袋)_.jar
+#### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar
 
 * 修改了战利品袋的掉落概率，不同的袋子掉落物品如下
 
 ### 21 - 玩家削弱
-#### 211 - levelhearts(等级血量)_.jar
+#### 211 - levelhearts(等级血量)_2.4.0.jar
 
 * level heart 血量如下
 
 * 死亡血量消失
 
-* 
-
-#### 212 - HungerOverhaul(饥饿改革)_.jar
-#### 213 - SpiceOfLife(食物限制)_.jar
+#### 212 - HungerOverhaul(饥饿改革)_1.3.3.jenkins148.jar
+#### 213 - SpiceOfLife(食物限制)_1.3.12.jar
 ### 22 - 世界增强
-#### 221 - deadlyworld(致命世界)_.jar
-#### 222 - HardcoreDarkness(真实黑夜)_.jar
-#### 223 - RealisticTorches(真实火把)_.jar
+#### 221 - deadlyworld(致命世界)_1.1.1.jar
+#### 222 - HardcoreDarkness(真实黑夜)_2.0.jar
+#### 223 - RealisticTorches(真实火把)_2.1.1.jar
 ### 23 - 怪物增强
-#### 231 - InfernalMobs(精英怪)_.jar
-#### 232 - ZombieAwareness(僵尸意志)_.jar
-#### 233 - MonsterSwarm(怪物增强)_.jar
+#### 231 - InfernalMobs(精英怪)_Aug_20_2021.jar
+#### 232 - ZombieAwareness(僵尸意志)_1.11.16.jar
+#### 233 - MonsterSwarm(怪物增强)_2.0.1.jar
 
 
 ## 3 - 常用保留mod
