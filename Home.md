@@ -10,13 +10,15 @@
  
 #### 0 - minecraft_1.12.2.jar
 
-* 死亡掉落：开启
+* 死亡掉落：开启 (default)
 
-* 火焰蔓延：开启
+* 火焰蔓延：开启 (default)
 
-* 死亡掉落：开启
+* 死亡掉落：开启 (default)
 
-* 昼夜循环：关闭 - 永夜
+* `/gamerule doDaylightCycle false` 昼夜循环：关闭 - 永夜
+
+* `/time set 96012900` 恒定时间为第4000天的12900
 
 #### 001 - forge_.jar
 
@@ -125,21 +127,23 @@
 
 
 ## 3 - 常用保留mod
-#### 301 - JourneyMap(旅行地图)_.jar
-#### 302 - Hwyla(物品信息显示)_.jar
-#### 303 - JEI(合成表)_.jar
-#### 304 - Waystones(传送石碑)_.jar
-#### 305 - TrashSlot(垃圾桶)_.jar
-#### 306 - Backpacked(背包)_.jar
-#### 307 - BuildingGadgets(建筑小帮手)_.jar
-#### 308 - gravestone(墓碑mod)_.jar
+#### 301 - JourneyMap(旅行地图)_5.7.1.jar
+#### 302 - Hwyla(物品信息显示)_1.8.26-B41.jar
+#### 303 - JEI(合成表)_4.16.1.302.jar
+#### 304 - Waystones(传送石碑)_4.1.0.jar
+#### 305 - TrashSlot(垃圾桶)_8.4.10.jar
+#### ~~306 - Backpacked(背包)_.jar~~
+#### ~~307 - BuildingGadgets(建筑小帮手)_.jar~~
+#### 308 - gravestone(墓碑mod)_1.10.3.jar
+#### 316 - Traveler'sBackpack(旅行背包)_1.0.35.jar
 
 ## 4 - 构建辅助mod
-#### 401 - Worldedit(世界编辑器)_.jar
-#### 402 - CraftTweaker(自定义模组)_.jar
-#### 403 - EditMobDrops(自定义掉落)_.jar
-#### 404 - CustomSkinLoader(皮肤插件)_.jar
-#### 405 - FTBQuests(任务系统)_.jar
+#### 401 - Worldedit(世界编辑器)_6.1.10.jar
+#### 402 - CraftTweaker2(自定义模组)_4.1.20.682.jar
+#### 403 - EditMobDrops(自定义掉落)_1.4.1.jar
+#### 404 - CustomSkinLoader(皮肤插件)_14.14.jar
+#### ~~405 - FTBQuests(任务系统)_.jar~~
+#### 406 - CustomNPCs(NPC模组)_05Jul20.jar
 
 ## 5 - 前置mod
 #### 501 - iChunUtil(201前置)_7.2.2.jar
@@ -150,11 +154,7 @@
 
 
 
-
-
-
-
 ## 9 - 单机mod
-#### 901 - HideArmor(隐藏装甲)_.jar
-#### 902 - NBTTool(NBT标签显示器)_.jar
-#### 903 - CocoaInput(输入法修复)_.jar
+#### ~~901 - HideArmor(隐藏装甲)_.jar~~
+#### ~~902 - NBTTool(NBT标签显示器)_.jar~~
+#### 903 - CocoaInput(输入法修复)_3.1.5.jar
