@@ -151,7 +151,7 @@ recipes.addShaped(<item:ic2:mining_laser>,
 //==========================================================
 ```
 
-* 修改了 反应堆访问接口, 风力动能发生器, 高炉, 采矿机, 复制机, 创造模式发电机, 采矿镭射枪 的合成表，具体合成表请进入游戏中使用 jei 查看
+* 修改了 反应堆访问接口, 风力动能发生器, 高炉, 采矿机, 复制机, 创造模式发电机, 采矿镭射枪 的合成表
 
 ##### `config/ic2.ini`
 * [145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
@@ -164,8 +164,6 @@ recipes.addShaped(<item:ic2:mining_laser>,
 
 #### 102 - The_Lost_Cities(失落城市)_2.0.22.jar
 * 使用 waterbubbles 生成世界地形
-
-* 修改箱子战利品如下
 
 #### ~~103 - Lost_Souls(失落灵魂)_.jar~~
 ##### `config/lostsouls.cfg`
@@ -184,7 +182,7 @@ recipes.addShaped(<item:ic2:mining_laser>,
 
 #### 104 - Scape_and_Run:Parasites(寄生虫)_1.9.6.jar
 #### 105 - Resident_Evil_8(生化危机)_2.1.jar
-##### `scripts/105_Resident_Evil_8.zs` 删除了部分合成表
+##### `scripts/105_Resident_Evil_8.zs` 删除了枪械的合成表
 ```
 //==========================================================
 
@@ -235,7 +233,7 @@ recipes.addShaped(<item:portalgun:item_portalgun>,
 * 基础枪械和所有子弹需要通过战利品袋开出，详细概率参见下一节 `#### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar`
 
 
-##### `scripts/202_MrCrayfish_sGun.zs` 增加了
+##### `scripts/202_MrCrayfish_sGun.zs` 增加了高阶枪械的合成表
 ```
 //==========================================================
 
@@ -437,7 +435,9 @@ $STARTBAG:lootbag_Legendary:4
 $ENDBAG:lootbag_Legendary
 ```
 
-其中包括
+说明如下
+
+* 修改了各奖励包的说明
 
 * 奖励包出现概率
 
@@ -453,83 +453,103 @@ $ENDBAG:lootbag_Legendary
 
 * 普通
 
-|物品名称| 数量 | 出现概率|
+|物品名称| 数量 | 权重|
 |---|---|---|
-|经验之瓶| 8 ~ 16 |25%|
-|烤牛肉| 16 ~ 32 |25%|
-|咖啡| 1 ~ 4 |25%|
-|金块| 1 ~ 2 |10%|
-|火把| 16 ~ 32 |10%|
-|钻石块| 1 ~ 2 |2%|
+|经验之瓶| 8 ~ 16 |25|
+|烤牛肉| 16 ~ 32 |25|
+|咖啡| 1 ~ 4 |25|
+|金块| 1 ~ 2 |10|
+|火把| 16 ~ 32 |10|
+|钻石块| 1 ~ 2 |2|
 
 * 不寻常
 
-|物品名称| 数量 | 出现概率|
+|物品名称| 数量 | 权重|
 |---|---|---|
-|经验之瓶| 16 ~ 64 |50%|
-|基础子弹| 16 ~ 64 |25%|
-|高级子弹| 8 ~ 32 |25%|
-|霰弹子弹| 16 ~ 64 |25%|
-|金块| 2 ~ 4 |10%|
-|钻石块| 1 ~ 2 |10%|
-|火把| 32 ~ 64 |10%|
-|导弹| 1 ~ 4 |2%|
-|手榴弹| 1 ~ 4 |2%|
-|闪光弹| 1 ~ 4 |2%|
+|经验之瓶| 16 ~ 64 |50|
+|基础子弹| 16 ~ 64 |25|
+|高级子弹| 8 ~ 32 |25|
+|霰弹子弹| 16 ~ 64 |25|
+|金块| 2 ~ 4 |10|
+|钻石块| 1 ~ 2 |10|
+|火把| 32 ~ 64 |10|
+|导弹| 1 ~ 4 |2|
+|手榴弹| 1 ~ 4 |2|
+|闪光弹| 1 ~ 4 |2|
 
 * 稀有
 
-|物品名称| 数量 | 出现概率|
+|物品名称| 数量 | 权重|
 |---|---|---|
-|经验之瓶| 64 ~ 64 |50%|
-|金块| 4 ~ 16 |25%|
-|钻石块| 2 ~ 4 |25%|
-|火把| 64 ~ 64 |25%|
-|一次性手枪| 1 ~ 1 |10%|
-|霰弹枪| 1 ~ 1 |2%|
-|突击步枪| 1 ~ 1 |2%|
-|轻型冲锋枪| 1 ~ 1 |2%|
+|经验之瓶| 64 ~ 64 |50|
+|金块| 4 ~ 16 |25|
+|钻石块| 2 ~ 4 |25|
+|火把| 64 ~ 64 |25|
+|一次性手枪| 1 ~ 1 |10|
+|霰弹枪| 1 ~ 1 |2|
+|突击步枪| 1 ~ 1 |2|
+|轻型冲锋枪| 1 ~ 1 |2|
 
 * 史诗
 
-|物品名称| 数量 | 出现概率|
+|物品名称| 数量 | 权重|
 |---|---|---|
-|废料包| 16 ~ 32 |50%|
-|废料包| 32 ~ 64 |25%|
-|金苹果| 1 ~ 4 |25%|
-|末地传送门| 1 ~ 1 |10%|
-|瞄准镜（小）| 1 ~ 1 |10%|
-|瞄准镜（中）| 1 ~ 1 |10%|
-|瞄准镜（大）| 1 ~ 1 |10%|
-|消音器| 1 ~ 1 |10%|
-|附魔金苹果| 1 ~ 4 |2%|
-|下界之星| 1 ~ 1 |2%|
+|废料包| 16 ~ 32 |50|
+|废料包| 32 ~ 64 |25|
+|金苹果| 1 ~ 4 |25|
+|末地传送门| 1 ~ 1 |10|
+|瞄准镜（小）| 1 ~ 1 |10|
+|瞄准镜（中）| 1 ~ 1 |10|
+|瞄准镜（大）| 1 ~ 1 |10|
+|消音器| 1 ~ 1 |10|
+|附魔金苹果| 1 ~ 4 |2|
+|下界之星| 1 ~ 1 |2|
 
 * 传奇
 
-|物品名称| 数量 | 出现概率|
+|物品名称| 数量 | 权重|
 |---|---|---|
-|末地传送门| 1 ~ 2 |25%|
-|心之容器| 1 ~ 1 |10%|
-|下界之星| 1 ~ 1 |10%|
-|基岩| 1 ~ 1 |2%|
+|末地传送门| 1 ~ 2 |25|
+|心之容器| 1 ~ 1 |10|
+|下界之星| 1 ~ 1 |10|
+|基岩| 1 ~ 1 |2|
 
 
 ##### `lootbags.cfg`
 
-* [31] `B:"Disable Opener Recipe"=true` (false -> true) 
+* [31] `B:"Disable Opener Recipe"=true` (false -> true) 禁止打开后的合成带合成
 
-* [34] `B:"Disable Recycler Recipe"=true` (false -> true) 
+* [34] `B:"Disable Recycler Recipe"=true` (false -> true) 禁止合成袋回收（mod自带，非ic2的回收）
 
-* [37] `B:"Disable Storage Recipe"=true` (false -> true) 
+* [37] `B:"Disable Storage Recipe"=true` (false -> true) 禁止使用合成袋的储存
 
-* [40] `B:"Limit bag drop to one bag per death"=true` (false -> true) 
+* [40] `B:"Limit bag drop to one bag per death"=true` (false -> true) 限制每次只能掉落个合成袋
 
+* 
 ### 21 - 玩家削弱
 #### 211 - levelhearts(等级血量)_2.4.0.jar
-* level heart 血量如下
+##### `config/levelhearts.cfg`
 
-* 死亡血量不消失
+* [26] `I:"Default Health"=6` (20 -> 6) 默认血上限 6 点
+
+* [40-48]
+```
+        I:"Level Ramp" <
+            5
+            10
+            15
+            20
+            25
+            30
+            35
+         >
+```
+5级/10级/15级/20级/25级/30级/35级会增加 2 点血上限
+
+* [61] `I:"Maximum Health"=60` (-1 -> 60)最大血上限 60 点
+
+* [74] `I:"Punish Health"=2` (-1 -> 2)死亡会减少 2 点血上限
+
 
 #### ~~212 - HungerOverhaul(饥饿改革)_1.3.3.jenkins148.jar~~
 #### ~~213 - SpiceOfLife(食物限制)_1.3.12.jar~~
@@ -539,14 +559,46 @@ $ENDBAG:lootbag_Legendary
 #### 223 - RealisticTorches(真实火把)_2.1.1.jar
 ### 23 - 怪物增强
 #### 231 - InfernalMobs(精英怪)_Aug_20_2021.jar
+* [45] `B:EntityWitch=true` (false -> true) 默认女巫为精英怪
+
+* [48] `B:EntityZombieVillager=true` (false -> true) 默认僵尸村民为精英怪
+
+* [70] `D:EntitySkeleton=10.0` (20 -> 10) 小白血量调整为10点
+
+* [73] `D:EntityWitch=50.0` (26 -> 50) 女巫血量调整到50点
+
+* [76] `D:EntityZombieVillager=100.0` (20 -> 100) 僵尸村民血量调整到 100 点
+
+* [97] `B:"MM_Ninja enabled"=false` (true -> false)
+
+* [103] `B:"MM_Sprint enabled"=false` (true -> false)
+
+* [106] `B:"MM_Vengeance enabled"=false` (true -> false)关闭了忍者、瞬移、复仇属性
+
+* [112-114]
+```
+    S:droppedItemIDsElite=lootbags:itemlootbag-2-5,lootbags:itemlootbag:1-1-1,lootbags:itemlootbag:2-0-1
+    S:droppedItemIDsInfernal=lootbags:itemlootbag:1-2-5,lootbags:itemlootbag:2-1-1,lootbags:itemlootbag:3-0-1
+    S:droppedItemIDsUltra=lootbags:itemlootbag:2-2-5,lootbags:itemlootbag:3-1-1,lootbags:itemlootbag:4-0-1
+``` 
+
+修改了掉落物
+
+1. 普通精英怪：2-5个普通奖励袋，1个不寻常奖励袋，0-1个稀有奖励袋
+2. 稀有精英怪：2-5个不寻常奖励袋，1个稀有奖励袋，0-1个史诗奖励袋
+3. 极强精英怪：2-5个稀有奖励袋，1个史诗奖励袋，0-1个传奇奖励袋
+
 #### 232 - ZombieAwareness(僵尸意志)_1.11.16.jar
 #### 233 - MonsterSwarm(怪物增强)_2.0.1.jar
+##### `config.monsterswarm.cfg`
+
+* [20] `S:"Swarm Overworld Surface"=ALWAYS` 总是允许怪物破坏地表上的方块
+
 ## 3 - 常用保留mod
 #### 301 - JourneyMap(旅行地图)_5.7.1.jar
 #### 302 - Hwyla(物品信息显示)_1.8.26-B41.jar
 #### 303 - JEI(合成表)_4.16.1.302.jar
 #### 304 - Waystones(传送石碑)_4.1.0.jar
-
 ##### `scripts/304_Waystones.zs` 修改传送石、传送石碑合成表
 ```
 //==========================================================
@@ -573,25 +625,25 @@ recipes.addShaped(<item:waystones:warp_stone>,
 ```
 ##### `config/Waystones.cfg`
 
-* [28] `B:"Create JourneyMap Waypoint"=true` (false -> true)
+* [28] `B:"Create JourneyMap Waypoint"=true` (false -> true)传送石碑会建新的导航点
 
-* [34] `B:"Allow Global Waystones for Everyone"=true` (false -> true)
+* [34] `B:"Allow Global Waystones for Everyone"=true` (false -> true)共享石碑导航点
 
-* [37] `I:"Blocks per XP Level"=0` (500 -> 0)
+* [37] `I:"Blocks per XP Level"=0` (500 -> 0)传送需要经验修正至0点
 
-* [43] `I:"Dimensional Warp XP Cost"=0` (3 -> 0)
+* [43] `I:"Dimensional Warp XP Cost"=0` (3 -> 0)warp 传送经验修正至0点
 
-* [52] `B:"Global Waystones Cost XP"=false` (true -> false)
+* [52] `B:"Global Waystones Cost XP"=false` (true -> false)跨维度传送需要经验修正至0点
 
-* [66] `I:"Maximum XP Cost"=0` (3 -> 0)
+* [66] `I:"Maximum XP Cost"=0` (3 -> 0)最大需要经验修正到0点
 
-* [84] `I:"Teleport Button Cooldown"=1` (300 -> 1)
+* [84] `I:"Teleport Button Cooldown"=1` (300 -> 1)传送冷却修正到1秒
 
-* [101] `I:"Warp Stone Cooldown"=1` (300 -> 1)
+* [101] `I:"Warp Stone Cooldown"=1` (300 -> 1)warp冷却修正到1秒
 
 * [109] `I:"Warp Stone Use Time"=8` (32 -> 8)
 
-* [112] `B:"Waystone Costs XP"=true` (true -> false)
+* [112] `B:"Waystone Costs XP"=false` (true -> false)传送石碑改为不需要经验
 
 
 #### 305 - TrashSlot(垃圾桶)_8.4.10.jar
@@ -615,7 +667,6 @@ recipes.addShaped(<item:waystones:warp_stone>,
 #### 502 - Obfuscate(202前置)_0.4.2.jar
 #### 503 - applecore(212/213前置)_3.4.0.jar
 #### 504 - coroutil(232前置)_1.2.37.jar
-#### 501 - NotEnoughItems(NEI)_.jar
 ## 9 - 单机mod
 #### ~~901 - HideArmor(隐藏装甲)_.jar~~
 #### ~~902 - NBTTool(NBT标签显示器)_.jar~~
