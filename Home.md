@@ -20,23 +20,139 @@
 
 * `/time set 96012900` 恒定时间为第4000天的12900
 
-#### 001 - forge_.jar
+* 枪械4S店（十三周目）交易项目
 
-* 涉及多 mod 的调整
 
-* 枪械4S店 交易列表
+#### 001 - forge_14.23.5.2855.jar
 
-* 炼金术 交换列表
+##### `scripts/001_mc_new.zs` 炼金术 制作表
+
+```
+//==========================================================
+
+    /* 原版 mc 追加合成表 - 炼金术*/
+
+
+//==========================================================
+
+// 黄金 -> 钻石
+recipes.addShaped(<item:minecraft:diamond_block>,
+    [[<minecraft:gold_block>, null, <minecraft:gold_block>],
+     [null, <minecraft:gold_block>, null],
+     [<minecraft:gold_block>, <ic2:mug:3>, <minecraft:gold_block>]]
+);
+
+// 钻石 -> 末影水晶
+recipes.addShaped(<item:minecraft:end_crystal>,
+    [[<minecraft:diamond_block>, null, <minecraft:diamond_block>],
+     [null, <minecraft:diamond_block>, null],
+     [<minecraft:diamond_block>, <ic2:mug:3>, <minecraft:diamond_block>]]
+);
+
+// 末影水晶 -> 下界之星
+recipes.addShaped(<item:minecraft:nether_star>,
+    [[<minecraft:end_crystal>, null, <minecraft:end_crystal>],
+     [null, <minecraft:end_crystal>, null],
+     [<minecraft:end_crystal>, <ic2:mug:3>, <minecraft:end_crystal>]]
+);
+
+// 下界之星 -> 末地传送门
+recipes.addShaped(<item:minecraft:end_portal_frame>,
+    [[<minecraft:nether_star>, null, <minecraft:nether_star>],
+     [null, <minecraft:nether_star>, null],
+     [<minecraft:nether_star>, <ic2:energy_crystal>.withTag({charge: 1000000.0}), <minecraft:nether_star>]]
+);
+
+// 下届传送门 -> 下届之星
+recipes.addShaped(<item:minecraft:nether_star> * 4,
+    [[<minecraft:end_portal_frame>]]
+);
+
+// 基岩 -> 下届传送门
+recipes.addShaped(<item:minecraft:end_portal_frame> * 4,
+    [[<minecraft:bedrock>]]
+);
+//==========================================================
+```
+
+* 合成线路：5^4 金块 = 5^3 钻石块 = 5^2末影水晶 = 5 下届之星 = 末地传送门
+
+* 分解线路：基岩 = 4 末地传送门 = 4^2 下届之星
 
 
 ## 1 - 核心mod
 
 #### 101 - industrialcraft2(工业2)_2.8.188-ex112.jar
+##### `scripts/101_ic2.zs`
+```
+//==========================================================
 
-* 修改了如下合成表
+    /* ic2 重置合成表*/
 
-##### `scripts/re`
-##### `file_name = ic2.ini`
+
+//==========================================================
+
+// 反应堆访问接口
+recipes.removeShaped(<item:ic2:te:23>);
+recipes.addShaped(<item:ic2:te:23>,
+    [[<ic2:resource:14>, <ic2:resource:14>, <ic2:resource:14>],
+     [<ic2:resource:14>, <minecraft:bedrock>, <ic2:resource:14>],
+     [<ic2:resource:14>, <ic2:resource:14>, <ic2:resource:14>]]
+);
+
+// 风力动能发生器
+recipes.removeShaped(<item:ic2:te:21>);
+recipes.addShaped(<item:ic2:te:21>,
+    [[<ic2:crafting:29>, <minecraft:end_portal_frame>, <ic2:crafting:29>],
+     [<ic2:crafting:29>, <ic2:resource:12>, <ic2:crafting:29>],
+     [<ic2:crafting:29>, <ic2:resource:12>, <ic2:crafting:29>]]
+);
+
+// 高炉
+recipes.removeShaped(<item:ic2:te:50>);
+recipes.addShaped(<item:ic2:te:50>,
+    [[<ic2:casing:3>, <minecraft:end_portal_frame>, <ic2:casing:3>],
+     [<ic2:casing:3>, <ic2:resource:12>, <ic2:casing:3>],
+     [<ic2:casing:3>, <ic2:crafting:7>, <ic2:casing:3>]]
+);
+
+// 采矿机
+recipes.removeShaped(<item:ic2:te:60>);
+recipes.addShaped(<item:ic2:te:60>,
+    [[<minecraft:bedrock>, <minecraft:chest>, <minecraft:bedrock>],
+     [<ic2:crafting:1>, <ic2:resource:12>, <ic2:crafting:1>],
+     [null, <ic2:mining_pipe>, null]]
+);
+
+// 复制机
+recipes.removeShaped(<item:ic2:te:63>);
+recipes.addShaped(<item:ic2:te:63>,
+    [[<minecraft:bedrock>, <ic2:te:79>, <minecraft:bedrock>],
+     [<ic2:te:39>, <ic2:te:39>, <ic2:te:39>], 
+     [<minecraft:bedrock>, <ic2:te:79>, <minecraft:bedrock>]]
+);
+
+// 创造模式发电机
+recipes.removeShaped(<item:ic2:te:86>);
+recipes.addShaped(<item:ic2:te:86>,
+    [[<minecraft:bedrock>, <minecraft:bedrock>, <minecraft:bedrock>],
+     [<minecraft:bedrock>, <minecraft:barrier>, <minecraft:bedrock>],
+     [<minecraft:bedrock>, <minecraft:bedrock>, <minecraft:bedrock>]]
+);
+
+// 采矿镭射枪
+recipes.removeShaped(<item:ic2:mining_laser>);
+recipes.addShaped(<item:ic2:mining_laser>,
+    [[<ic2:crafting:3>, <ic2:energy_crystal>, <ic2:crafting:3>],
+     [<ic2:crafting:2>, <minecraft:end_portal_frame>, <ic2:crafting:2>],
+     [<ic2:crafting:3>, <cgm:assault_rifle>, <ic2:crafting:3>]]
+);
+//==========================================================
+```
+
+* 修改了 反应堆访问接口, 风力动能发生器, 高炉, 采矿机, 复制机, 创造模式发电机, 采矿镭射枪 的合成表，具体合成表请进入游戏中使用 jei 查看
+
+##### `config/ic2.ini`
 * [145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
 
 * [161] `euPerChunk = 10.0` (区块加载器能量消耗：1 -> 10，为默认的10倍，单位EU/(chunk * tick))
@@ -46,13 +162,12 @@
 * [268] `volume = 0.25`(默认ic2设备音量：1 -> 0.25，为默认的0.25倍，调小了默认音量)
 
 #### 102 - The_Lost_Cities(失落城市)_2.0.22.jar
-
 * 使用 waterbubbles 生成世界地形
 
 * 修改箱子战利品如下
 
 #### ~~103 - Lost_Souls(失落灵魂)_.jar~~
-##### `file_name = lostsouls.cfg`
+##### `config/lostsouls.cfg`
 
 * [57] `S:messageBuildingCleared=我们安全了，暂时的！`
 
@@ -67,21 +182,102 @@
 * [93][100][107][108][109][114][121][128] `（删除）`
 
 #### 104 - Scape_and_Run:Parasites(寄生虫)_1.9.6.jar
-
 #### 105 - Resident_Evil_8(生化危机)_2.1.jar
+##### `scripts/105_Resident_Evil_8.zs` 删除了部分合成表
+```
+//==========================================================
+
+    /* 生化危机 重置合成表*/
+
+
+//==========================================================
+
+// 移除所有枪械的合成
+recipes.removeShaped(<item:rejoymod:gm79>);
+recipes.removeShaped(<item:rejoymod:m1897>);
+recipes.removeShaped(<item:rejoymod:w870>);
+recipes.removeShaped(<item:rejoymod:syg12>);
+recipes.removeShaped(<item:rejoymod:m1851>);
+recipes.removeShaped(<item:rejoymod:stake>);
+recipes.removeShaped(<item:rejoymod:beretta92fs>);
+
+//==========================================================
+```
 
 ## 2 - 主要mod
 ### 20 - 玩家增强
 #### 201 - Portal_Gun(传送枪)_7.1.0.jar
+##### `scripts/201_Portal_Gun.zs` 修改了传送枪的合成表
 
-* 修改了传送枪的合成表如下
+```
+//==========================================================
+
+    /* 传送枪 重置合成表*/
+
+
+//==========================================================
+
+// 传送枪
+recipes.removeShaped(<item:portalgun:item_portalgun>);
+recipes.addShaped(<item:portalgun:item_portalgun>,
+    [[<minecraft:bedrock>, <ic2:te:2>, <minecraft:bedrock>],
+     [<portalgun:item_miniature_black_hole>, <ic2:mining_laser:26>, <portalgun:item_miniature_black_hole>],
+     [<minecraft:bedrock>, <ic2:te:2>, <minecraft:bedrock>]]
+);
+
+//==========================================================
+```
 
 #### 202 - MrCrayfish'sGun(枪械模组)_0.15.3.jar
-
 * 取消了所有枪械、子弹的合成
 
-#### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar
+* 基础枪械和所有子弹需要通过战利品袋开出，详细概率参见下一节 `#### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar`
 
+
+##### `scripts/202_MrCrayfish_sGun.zs` 增加了
+```
+//==========================================================
+
+    /* 枪械模组 重置合成表*/
+
+
+//==========================================================
+
+// 删除 枪械工作台 的合成
+recipes.removeShaped(<item:cgm:workbench>);
+
+// 添加 来福枪 的合成
+recipes.addShaped(<item:cgm:rifle>,
+    [[<minecraft:poisonous_potato>, <minecraft:poisonous_potato>, <minecraft:poisonous_potato>], 
+     [<minecraft:beetroot>, <cgm:handgun>, <minecraft:beetroot>],
+     [<minecraft:melon>, <minecraft:bedrock>, <minecraft:melon>]]
+);
+
+// 添加 榴弹发射器 的合成
+recipes.addShaped(<cgm:grenade_launcher>,
+    [[<deadlyworld:infested_minecraft_dirt:2>, <deadlyworld:infested_minecraft_dirt:2>, <deadlyworld:infested_minecraft_dirt:2>],
+     [<minecraft:fish:3>, <cgm:shotgun>, <minecraft:fish:3>],
+     [<minecraft:bedrock>, <minecraft:fish:3>, <minecraft:bedrock>]]
+);
+
+// 添加 火箭筒 的合成
+recipes.addShaped(<cgm:bazooka>,
+    [[<minecraft:glowstone>, <minecraft:glowstone>, <minecraft:glowstone>],
+     [<minecraft:nether_wart>, <cgm:assault_rifle>, <minecraft:nether_wart>],
+     [<minecraft:bedrock>, <minecraft:nether_wart>, <minecraft:bedrock>]]
+);
+
+// 添加 机关枪 的合成
+recipes.addShaped(<cgm:chain_gun>,
+    [[<minecraft:dye:3>, <minecraft:dye:3>, <minecraft:dye:3>],
+     [<minecraft:sponge>, <cgm:machine_pistol>, <minecraft:sponge>],
+     [<minecraft:bedrock>, <minecraft:sponge>, <minecraft:bedrock>]]
+);
+
+//==========================================================
+```
+
+#### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar
 ##### `Lootbags_BagConfig.cfg`
 
 * [5] `$BAGTEXTUNOPENED:$AQUA:笑死，掉落了一袋垃圾`
@@ -102,11 +298,69 @@
 
 * [112-381] `（删除）`
 
-* 掉落物 普通：
-罕见：各种子弹、手榴弹
-稀有：各种枪械
-史诗：钻石、心之容器
-传奇：废料、基岩
+* 普通
+
+|物品名称| 数量 | 出现概率|
+|---|---|---|
+|经验之瓶| 8 ~ 16 |25|
+|烤牛肉| 16 ~ 32 |25|
+|咖啡| 1 ~ 4 |25|
+|金块| 1 ~ 2 |10|
+|火把| 16 ~ 32 |10|
+|钻石块| 1 ~ 2 |2|
+
+* 不寻常
+
+|物品名称| 数量 | 出现概率|
+|---|---|---|
+|经验之瓶| 16 ~ 64 |50|
+|基础子弹| 16 ~ 64 |25|
+|高级子弹| 8 ~ 32 |25|
+|霰弹子弹| 16 ~ 64 |25|
+|金块| 2 ~ 4 |10|
+|钻石块| 1 ~ 2 |10|
+|火把| 32 ~ 64 |10|
+|导弹| 1 ~ 4 |2|
+|手榴弹| 1 ~ 4 |2|
+|闪光弹| 1 ~ 4 |2|
+
+* 稀有
+
+|物品名称| 数量 | 出现概率|
+|---|---|---|
+|经验之瓶| 64 ~ 64 |50|
+|金块| 4 ~ 16 |25|
+|钻石块| 2 ~ 4 |25|
+|火把| 64 ~ 64 |25|
+|一次性手枪| 1 ~ 1 |10|"{AmmoCount| 60}"|
+|霰弹枪| 1 ~ 1 |2|
+|突击步枪| 1 ~ 1 |2|
+|轻型冲锋枪| 1 ~ 1 |2|
+
+* 史诗
+
+|物品名称| 数量 | 出现概率|
+|---|---|---|
+|废料包| 16 ~ 32 |50|
+|废料包| 32 ~ 64 |25|
+|金苹果| 1 ~ 4 |25|
+|末地传送门| 1 ~ 1 |10|
+|瞄准镜（小）| 1 ~ 1 |10|
+|瞄准镜（中）| 1 ~ 1 |10|
+|瞄准镜（大）| 1 ~ 1 |10|
+|消音器| 1 ~ 1 |10|
+|附魔金苹果| 1 ~ 4 |2|
+|下界之星| 1 ~ 1 |2|
+
+* 传奇
+
+|物品名称| 数量 | 出现概率|
+|---|---|---|
+|末地传送门| 1 ~ 2 |25|
+|心之容器| 1 ~ 1 |10|
+|下界之星| 1 ~ 1 |10|
+|基岩| 1 ~ 1 |2|
+
 
 ##### `lootbags.cfg`
 
@@ -120,10 +374,9 @@
 
 ### 21 - 玩家削弱
 #### 211 - levelhearts(等级血量)_2.4.0.jar
-
 * level heart 血量如下
 
-* 死亡血量消失
+* 死亡血量不消失
 
 #### ~~212 - HungerOverhaul(饥饿改革)_1.3.3.jenkins148.jar~~
 #### ~~213 - SpiceOfLife(食物限制)_1.3.12.jar~~
@@ -135,30 +388,67 @@
 #### 231 - InfernalMobs(精英怪)_Aug_20_2021.jar
 #### 232 - ZombieAwareness(僵尸意志)_1.11.16.jar
 #### 233 - MonsterSwarm(怪物增强)_2.0.1.jar
-
-
 ## 3 - 常用保留mod
 #### 301 - JourneyMap(旅行地图)_5.7.1.jar
 #### 302 - Hwyla(物品信息显示)_1.8.26-B41.jar
 #### 303 - JEI(合成表)_4.16.1.302.jar
 #### 304 - Waystones(传送石碑)_4.1.0.jar
 
-* 传送石碑的合成表修改如下
+##### `scripts/304_Waystones.zs` 修改传送石、传送石碑合成表
+```
+//==========================================================
 
-* 传送石作为新手装备，点击就送
+    /* 传送石碑 重置合成表*/
 
-* `config`
+
+//==========================================================
+
+// 传送石碑
+recipes.removeShaped(<item:waystones:waystone>);
+recipes.addShaped(<item:waystones:waystone>,
+    [[<minecraft:grass>, <waystones:warp_stone>],
+     [<minecraft:obsidian>, <ic2:plate:9>]]
+);
+
+// 传送石
+recipes.removeShaped(<item:waystones:warp_stone>);
+recipes.addShaped(<item:waystones:warp_stone>,
+    [[<minecraft:redstone>, <minecraft:ender_pearl>],
+     [<minecraft:emerald>, <ic2:dust:5>]]
+);
+//==========================================================
+```
+##### `config/Waystones.cfg`
+
+* [28] `B:"Create JourneyMap Waypoint"=true` (false -> true)
+
+* [34] `B:"Allow Global Waystones for Everyone"=true` (false -> true)
+
+* [37] `I:"Blocks per XP Level"=0` (500 -> 0)
+
+* [43] `I:"Dimensional Warp XP Cost"=0` (3 -> 0)
+
+* [52] `B:"Global Waystones Cost XP"=false` (true -> false)
+
+* [66] `I:"Maximum XP Cost"=0` (3 -> 0)
+
+* [84] `I:"Teleport Button Cooldown"=1` (300 -> 1)
+
+* [101] `I:"Warp Stone Cooldown"=1` (300 -> 1)
+
+* [109] `I:"Warp Stone Use Time"=8` (32 -> 8)
+
+* [112] `B:"Waystone Costs XP"=true` (true -> false)
+
 
 #### 305 - TrashSlot(垃圾桶)_8.4.10.jar
 #### ~~306 - Backpacked(背包)_.jar~~
 #### ~~307 - BuildingGadgets(建筑小帮手)_.jar~~
 #### 308 - gravestone(墓碑mod)_1.10.3.jar
 #### 316 - Traveler'sBackpack(旅行背包)_1.0.35.jar
-
 ## 4 - 构建辅助mod
 #### 401 - Worldedit(世界编辑器)_6.1.10.jar
 #### 402 - CraftTweaker2(自定义模组)_4.1.20.682.jar
-
 * 所有合成表的添加删除均放到 mod 修改内容
 
 * 跨 mod 的合成表添加删除放在 001 - forge 的修改中
@@ -167,16 +457,12 @@
 #### 404 - CustomSkinLoader(皮肤插件)_14.14.jar
 #### ~~405 - FTBQuests(任务系统)_.jar~~
 #### 406 - CustomNPCs(NPC模组)_05Jul20.jar
-
 ## 5 - 前置mod
 #### 501 - iChunUtil(201前置)_7.2.2.jar
 #### 502 - Obfuscate(202前置)_0.4.2.jar
 #### 503 - applecore(212/213前置)_3.4.0.jar
 #### 504 - coroutil(232前置)_1.2.37.jar
 #### 501 - NotEnoughItems(NEI)_.jar
-
-
-
 ## 9 - 单机mod
 #### ~~901 - HideArmor(隐藏装甲)_.jar~~
 #### ~~902 - NBTTool(NBT标签显示器)_.jar~~
