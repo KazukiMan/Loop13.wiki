@@ -33,6 +33,9 @@
 
 #### 101 - industrialcraft2(工业2)_2.8.188-ex112.jar
 
+* 修改了如下合成表
+
+##### `scripts/re`
 ##### `file_name = ic2.ini`
 * [145] `uuEnergyFactor = 3.0` (UU机能量消耗：1.0 -> 3.0，为默认的3倍，单位EU/10e-5 B)
 
@@ -48,7 +51,7 @@
 
 * 修改箱子战利品如下
 
-#### 103 - Lost_Souls(失落灵魂)_.jar
+#### ~~103 - Lost_Souls(失落灵魂)_.jar~~
 ##### `file_name = lostsouls.cfg`
 
 * [57] `S:messageBuildingCleared=我们安全了，暂时的！`
@@ -72,6 +75,9 @@
 ## 2 - 主要mod
 ### 20 - 玩家增强
 #### 201 - Portal_Gun(传送枪)_7.1.0.jar
+
+* 修改了传送枪的合成表如下
+
 #### 202 - MrCrayfish'sGun(枪械模组)_0.15.3.jar
 
 * 取消了所有枪械、子弹的合成
@@ -98,6 +104,12 @@
 
 * [112-381] `（删除）`
 
+* 掉落物 普通：
+罕见：各种子弹、手榴弹
+稀有：各种枪械
+史诗：钻石、心之容器
+传奇：废料、基岩
+
 ##### `lootbags.cfg`
 
 * [31] `B:"Disable Opener Recipe"=true` (false -> true) 
@@ -107,6 +119,7 @@
 * [37] `B:"Disable Storage Recipe"=true` (false -> true) 
 
 * [40] `B:"Limit bag drop to one bag per death"=true` (false -> true) 
+
 ### 21 - 玩家削弱
 #### 211 - levelhearts(等级血量)_2.4.0.jar
 
@@ -114,8 +127,8 @@
 
 * 死亡血量消失
 
-#### 212 - HungerOverhaul(饥饿改革)_1.3.3.jenkins148.jar
-#### 213 - SpiceOfLife(食物限制)_1.3.12.jar
+#### ~~212 - HungerOverhaul(饥饿改革)_1.3.3.jenkins148.jar~~
+#### ~~213 - SpiceOfLife(食物限制)_1.3.12.jar~~
 ### 22 - 世界增强
 #### 221 - deadlyworld(致命世界)_1.1.1.jar
 #### 222 - HardcoreDarkness(真实黑夜)_2.0.jar
@@ -131,6 +144,13 @@
 #### 302 - Hwyla(物品信息显示)_1.8.26-B41.jar
 #### 303 - JEI(合成表)_4.16.1.302.jar
 #### 304 - Waystones(传送石碑)_4.1.0.jar
+
+* 传送石碑的合成表修改如下
+
+* 传送石作为新手装备，点击就送
+
+* `config`
+
 #### 305 - TrashSlot(垃圾桶)_8.4.10.jar
 #### ~~306 - Backpacked(背包)_.jar~~
 #### ~~307 - BuildingGadgets(建筑小帮手)_.jar~~
@@ -140,6 +160,11 @@
 ## 4 - 构建辅助mod
 #### 401 - Worldedit(世界编辑器)_6.1.10.jar
 #### 402 - CraftTweaker2(自定义模组)_4.1.20.682.jar
+
+* 所有合成表的添加删除均放到 mod 修改内容
+
+* 跨 mod 的合成表添加删除放在 001 - forge 的修改中
+
 #### 403 - EditMobDrops(自定义掉落)_1.4.1.jar
 #### 404 - CustomSkinLoader(皮肤插件)_14.14.jar
 #### ~~405 - FTBQuests(任务系统)_.jar~~
@@ -157,4 +182,4 @@
 ## 9 - 单机mod
 #### ~~901 - HideArmor(隐藏装甲)_.jar~~
 #### ~~902 - NBTTool(NBT标签显示器)_.jar~~
-#### 903 - CocoaInput(输入法修复)_3.1.5.jar
+#### 903 - CocoaInput(输入法修复)_3.1.5.jar.disable
