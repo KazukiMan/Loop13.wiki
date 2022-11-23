@@ -10,6 +10,7 @@
  
 #### 0 - minecraft_1.12.2.jar
 
+##### 游戏内 command/命令方块
 * 死亡掉落：开启 (default)
 
 * 火焰蔓延：开启 (default)
@@ -20,7 +21,7 @@
 
 * `/time set 96012900` 恒定时间为第4000天的12900
 
-* 枪械4S店（十三周目）交易项目
+##### 枪械4S店（十三周目）交易项目
 
 
 #### 001 - forge_14.23.5.2855.jar
@@ -278,88 +279,240 @@ recipes.addShaped(<cgm:chain_gun>,
 ```
 
 #### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar
-##### `Lootbags_BagConfig.cfg`
+##### 重写了 `Lootbags_BagConfig.cfg`
+```
+$CONFIGVERSION:CONFIGVER257
+$STARTBAG:lootbag_Common:0
+    $ISSECRET:false
+    $BAGTEXTCOLOR:$WHITE
+    $BAGTEXTUNOPENED:$AQUA:笑死，掉落了一袋垃圾
+    $BAGTEXTOPENED:都说了这是一袋垃圾
+    $BAGTEXTSHIFT:$DROPCHANCES
+    $BAGVALUE:1:1
+    $PASSIVESPAWNWEIGHT:0
+    $PLAYERSPAWNWEIGHT:0
+    $MOBSPAWNWEIGHT:100
+    $BOSSSPAWNWEIGHT:500
+    $USEGENERALLOOTSOURCES:true
+    $MAXIMUMITEMS:5
+    $MINIMUMITEMS:5
+    $MAXIMUMGENERALLOOTWEIGHT:-1
+    $MINIMUMGENERALLOOTWEIGHT:-1
+    $PREVENTITEMREPEATS:none
+    $EXCLUDEENTITIES:false
+    $STARTWHITELIST
+        minecraft:experience_bottle:0:8:16:25
+        minecraft:cooked_beef:0:16:32:25
+        ic2:mug:3:1:4:25
+        minecraft:gold_block:0:1:2:10
+        minecraft:torch:0:16:32:10
+        minecraft:diamond_block:0:1:2:2
+    $ENDWHITELIST
+    $STARTBLACKLIST
+    $ENDBLACKLIST
+$ENDBAG:lootbag_Common
+$STARTBAG:lootbag_Uncommon:1
+    $ISSECRET:false
+    $BAGTEXTCOLOR:$GREEN
+    $BAGTEXTUNOPENED:$AQUA:消灭感染，一次一包垃圾
+    $BAGTEXTOPENED:也有可能这垃圾袋里装了两发子弹
+    $BAGTEXTSHIFT:$DROPCHANCES
+    $BAGVALUE:4:4
+    $PASSIVESPAWNWEIGHT:0
+    $PLAYERSPAWNWEIGHT:0
+    $MOBSPAWNWEIGHT:50
+    $BOSSSPAWNWEIGHT:250
+    $USEGENERALLOOTSOURCES:true
+    $MAXIMUMITEMS:5
+    $MINIMUMITEMS:5
+    $MAXIMUMGENERALLOOTWEIGHT:40
+    $MINIMUMGENERALLOOTWEIGHT:-1
+    $PREVENTITEMREPEATS:none
+    $EXCLUDEENTITIES:false
+    $STARTWHITELIST
+        minecraft:experience_bottle:0:16:64:50
+        cgm:basic_ammo:0:16:64:25
+        cgm:advanced_ammo:0:8:32:25
+        cgm:shell:0:16:64:25
+        minecraft:gold_block:0:2:4:10
+        minecraft:diamond_block:0:1:2:10
+        minecraft:torch:0:32:64:10
+        cgm:missile:0:1:4:2
+        cgm:grenade:0:1:4:2
+        cgm:stun_grenade:0:1:4:2
+    $ENDWHITELIST
+    $STARTBLACKLIST
+    $ENDBLACKLIST
+$ENDBAG:lootbag_Uncommon
+$STARTBAG:lootbag_Rare:2
+    $ISSECRET:false
+    $BAGTEXTCOLOR:$BLUE
+    $BAGTEXTUNOPENED:$AQUA:谁说垃圾袋里不能遗弃两把枪的？
+    $BAGTEXTOPENED:单抽大法好，入教保平安
+    $BAGTEXTSHIFT:$DROPCHANCES
+    $BAGVALUE:16:16
+    $PASSIVESPAWNWEIGHT:0
+    $PLAYERSPAWNWEIGHT:0
+    $MOBSPAWNWEIGHT:20
+    $BOSSSPAWNWEIGHT:100
+    $USEGENERALLOOTSOURCES:true
+    $MAXIMUMITEMS:5
+    $MINIMUMITEMS:5
+    $MAXIMUMGENERALLOOTWEIGHT:30
+    $MINIMUMGENERALLOOTWEIGHT:-1
+    $PREVENTITEMREPEATS:none
+    $EXCLUDEENTITIES:false
+    $STARTWHITELIST
+        minecraft:experience_bottle:0:64:64:50
+        minecraft:gold_block:0:4:16:25
+        minecraft:diamond_block:0:2:4:25
+        minecraft:torch:0:64:64:25
+        cgm:handgun:0:1:1:10:"{AmmoCount: 60}"
+        cgm:shotgun:0:1:1:2
+        cgm:assault_rifle:0:1:1:2
+        cgm:machine_pistol:0:1:1:2
+    $ENDWHITELIST
+    $STARTBLACKLIST
+    $ENDBLACKLIST
+$ENDBAG:lootbag_Rare
+$STARTBAG:lootbag_Epic:3
+    $ISSECRET:false
+    $BAGTEXTCOLOR:$LIGHT_PURPLE
+    $BAGTEXTUNOPENED:$AQUA:您的好友「史诗垃圾袋」已上线
+    $BAGTEXTOPENED:所以「史诗垃圾袋」到底是干垃圾还是湿垃圾
+    $BAGTEXTSHIFT:$DROPCHANCES
+    $BAGVALUE:64:64
+    $PASSIVESPAWNWEIGHT:0
+    $PLAYERSPAWNWEIGHT:0
+    $BOSSSPAWNWEIGHT:10
+    $MOBSPAWNWEIGHT:50
+    $USEGENERALLOOTSOURCES:true
+    $MAXIMUMITEMS:5
+    $MINIMUMITEMS:5
+    $MAXIMUMGENERALLOOTWEIGHT:20
+    $MINIMUMGENERALLOOTWEIGHT:-1
+    $PREVENTITEMREPEATS:none
+    $EXCLUDEENTITIES:false
+    $STARTWHITELIST
+        ic2:crafting:24:16:32:50
+        ic2:crafting:24:32:64:25
+        minecraft:golden_apple:0:1:4:25
+        minecraft:end_portal_frame:0:1:1:10
+        cgm:scope:0:1:1:10
+        cgm:scope:1:1:1:10
+        cgm:scope:2:1:1:10
+        cgm:silencer:0:1:1:10
+        minecraft:golden_apple:1:1:4:2
+        minecraft:nether_star:0:1:1:2
+    $ENDWHITELIST
+    $STARTBLACKLIST
+    $ENDBLACKLIST
+$ENDBAG:lootbag_Epic
+$STARTBAG:lootbag_Legendary:4
+    $ISSECRET:false
+    $BAGTEXTCOLOR:$GOLD
+    $BAGTEXTUNOPENED:$AQUA:恭喜您，获得了传奇废料包
+    $BAGTEXTOPENED:跟我念：传～奇～废～料～包～
+    $BAGTEXTSHIFT:$DROPCHANCES
+    $BAGVALUE:256:256
+    $PASSIVESPAWNWEIGHT:0
+    $PLAYERSPAWNWEIGHT:0
+    $MOBSPAWNWEIGHT:3
+    $BOSSSPAWNWEIGHT:15
+    $USEGENERALLOOTSOURCES:true
+    $MAXIMUMITEMS:5
+    $MINIMUMITEMS:5
+    $MAXIMUMGENERALLOOTWEIGHT:10
+    $MINIMUMGENERALLOOTWEIGHT:-1
+    $PREVENTITEMREPEATS:none
+    $EXCLUDEENTITIES:false
+    $STARTWHITELIST
+        minecraft:end_portal_frame:0:1:2:25
+        levelhearts:heart_container:0:1:1:10
+        minecraft:nether_star:0:1:1:10
+        minecraft:bedrock:0:1:1:2
+    $ENDWHITELIST
+    $STARTBLACKLIST
+    $ENDBLACKLIST
+$ENDBAG:lootbag_Legendary
+```
 
-* [5] `$BAGTEXTUNOPENED:$AQUA:笑死，掉落了一袋垃圾`
+其中包括
 
-* [6] `$BAGTEXTOPENED:都说了这是一袋垃圾`
+* 奖励包出现概率
 
-* [27] `$BAGTEXTUNOPENED:$AQUA:消灭感染，一次一包垃圾`
-    
-* [28] `$BAGTEXTOPENED:也有可能这垃圾袋里装了两发子弹`
+|物品名称| 出现概率|
+|---|---|
+|普通| 10%|
+|不寻常| 5%|
+|稀有| 2%|
+|史诗| 1%|
+|传奇| 0.3%|
 
-* [49] `$BAGTEXTUNOPENED:$AQUA:谁说垃圾袋里不能遗弃两把枪的？`
 
-* [50] `$BAGTEXTOPENED:单抽大法好，入教保平安`
-
-* [71] `$BAGTEXTUNOPENED:$AQUA:您的好友「史诗垃圾袋」已上线`
-
-* [72] `$BAGTEXTOPENED:所以「史诗垃圾袋」到底是干垃圾还是湿垃圾`
-
-* [112-381] `（删除）`
 
 * 普通
 
 |物品名称| 数量 | 出现概率|
 |---|---|---|
-|经验之瓶| 8 ~ 16 |25|
-|烤牛肉| 16 ~ 32 |25|
-|咖啡| 1 ~ 4 |25|
-|金块| 1 ~ 2 |10|
-|火把| 16 ~ 32 |10|
-|钻石块| 1 ~ 2 |2|
+|经验之瓶| 8 ~ 16 |25%|
+|烤牛肉| 16 ~ 32 |25%|
+|咖啡| 1 ~ 4 |25%|
+|金块| 1 ~ 2 |10%|
+|火把| 16 ~ 32 |10%|
+|钻石块| 1 ~ 2 |2%|
 
 * 不寻常
 
 |物品名称| 数量 | 出现概率|
 |---|---|---|
-|经验之瓶| 16 ~ 64 |50|
-|基础子弹| 16 ~ 64 |25|
-|高级子弹| 8 ~ 32 |25|
-|霰弹子弹| 16 ~ 64 |25|
-|金块| 2 ~ 4 |10|
-|钻石块| 1 ~ 2 |10|
-|火把| 32 ~ 64 |10|
-|导弹| 1 ~ 4 |2|
-|手榴弹| 1 ~ 4 |2|
-|闪光弹| 1 ~ 4 |2|
+|经验之瓶| 16 ~ 64 |50%|
+|基础子弹| 16 ~ 64 |25%|
+|高级子弹| 8 ~ 32 |25%|
+|霰弹子弹| 16 ~ 64 |25%|
+|金块| 2 ~ 4 |10%|
+|钻石块| 1 ~ 2 |10%|
+|火把| 32 ~ 64 |10%|
+|导弹| 1 ~ 4 |2%|
+|手榴弹| 1 ~ 4 |2%|
+|闪光弹| 1 ~ 4 |2%|
 
 * 稀有
 
 |物品名称| 数量 | 出现概率|
 |---|---|---|
-|经验之瓶| 64 ~ 64 |50|
-|金块| 4 ~ 16 |25|
-|钻石块| 2 ~ 4 |25|
-|火把| 64 ~ 64 |25|
-|一次性手枪| 1 ~ 1 |10|"{AmmoCount| 60}"|
-|霰弹枪| 1 ~ 1 |2|
-|突击步枪| 1 ~ 1 |2|
-|轻型冲锋枪| 1 ~ 1 |2|
+|经验之瓶| 64 ~ 64 |50%|
+|金块| 4 ~ 16 |25%|
+|钻石块| 2 ~ 4 |25%|
+|火把| 64 ~ 64 |25%|
+|一次性手枪| 1 ~ 1 |10%|
+|霰弹枪| 1 ~ 1 |2%|
+|突击步枪| 1 ~ 1 |2%|
+|轻型冲锋枪| 1 ~ 1 |2%|
 
 * 史诗
 
 |物品名称| 数量 | 出现概率|
 |---|---|---|
-|废料包| 16 ~ 32 |50|
-|废料包| 32 ~ 64 |25|
-|金苹果| 1 ~ 4 |25|
-|末地传送门| 1 ~ 1 |10|
-|瞄准镜（小）| 1 ~ 1 |10|
-|瞄准镜（中）| 1 ~ 1 |10|
-|瞄准镜（大）| 1 ~ 1 |10|
-|消音器| 1 ~ 1 |10|
-|附魔金苹果| 1 ~ 4 |2|
-|下界之星| 1 ~ 1 |2|
+|废料包| 16 ~ 32 |50%|
+|废料包| 32 ~ 64 |25%|
+|金苹果| 1 ~ 4 |25%|
+|末地传送门| 1 ~ 1 |10%|
+|瞄准镜（小）| 1 ~ 1 |10%|
+|瞄准镜（中）| 1 ~ 1 |10%|
+|瞄准镜（大）| 1 ~ 1 |10%|
+|消音器| 1 ~ 1 |10%|
+|附魔金苹果| 1 ~ 4 |2%|
+|下界之星| 1 ~ 1 |2%|
 
 * 传奇
 
 |物品名称| 数量 | 出现概率|
 |---|---|---|
-|末地传送门| 1 ~ 2 |25|
-|心之容器| 1 ~ 1 |10|
-|下界之星| 1 ~ 1 |10|
-|基岩| 1 ~ 1 |2|
+|末地传送门| 1 ~ 2 |25%|
+|心之容器| 1 ~ 1 |10%|
+|下界之星| 1 ~ 1 |10%|
+|基岩| 1 ~ 1 |2%|
 
 
 ##### `lootbags.cfg`
@@ -451,7 +604,7 @@ recipes.addShaped(<item:waystones:warp_stone>,
 #### 402 - CraftTweaker2(自定义模组)_4.1.20.682.jar
 * 所有合成表的添加删除均放到 mod 修改内容
 
-* 跨 mod 的合成表添加删除放在 001 - forge 的修改中
+* 跨 mod 的合成表和基于原版的合成表修改放在 001 - forge 的修改中
 
 #### 403 - EditMobDrops(自定义掉落)_1.4.1.jar
 #### 404 - CustomSkinLoader(皮肤插件)_14.14.jar
