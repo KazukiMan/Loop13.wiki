@@ -15,8 +15,6 @@
 
 * 火焰蔓延：开启 (default)
 
-* 死亡掉落：开启 (default)
-
 * `/gamerule doDaylightCycle false` 昼夜循环：关闭 - 永夜
 
 * `/time set 96012900` 恒定时间为第4000天的12900
