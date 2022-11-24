@@ -62,12 +62,12 @@ recipes.addShaped(<item:minecraft:end_portal_frame>,
      [<minecraft:nether_star>, <ic2:energy_crystal>.withTag({charge: 1000000.0}), <minecraft:nether_star>]]
 );
 
-// 下届传送门 -> 下届之星
+// 末地传送门 -> 下界之星
 recipes.addShaped(<item:minecraft:nether_star> * 4,
     [[<minecraft:end_portal_frame>]]
 );
 
-// 基岩 -> 下届传送门
+// 基岩 -> 末地传送门
 recipes.addShaped(<item:minecraft:end_portal_frame> * 4,
     [[<minecraft:bedrock>]]
 );
