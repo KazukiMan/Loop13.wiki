@@ -573,11 +573,11 @@ $ENDBAG:lootbag_Legendary
 
 * [106] `B:"MM_Vengeance enabled"=false` (true -> false)关闭了忍者、瞬移、复仇属性
 
-* [112-114]
+* [114-116]
 ```
-    S:droppedItemIDsElite=lootbags:itemlootbag-2-5,lootbags:itemlootbag:1-1-1,lootbags:itemlootbag:2-0-1
-    S:droppedItemIDsInfernal=lootbags:itemlootbag:1-2-5,lootbags:itemlootbag:2-1-1,lootbags:itemlootbag:3-0-1
-    S:droppedItemIDsUltra=lootbags:itemlootbag:2-2-5,lootbags:itemlootbag:3-1-1,lootbags:itemlootbag:4-0-1
+    S:droppedItemIDsElite=lootbags:itemlootbag:2-1-1
+    S:droppedItemIDsInfernal=lootbags:itemlootbag:3-1-1
+    S:droppedItemIDsUltra=lootbags:itemlootbag:4-1-1
 ``` 
 
 修改了掉落物
@@ -585,6 +585,15 @@ $ENDBAG:lootbag_Legendary
 1. 普通精英怪：2-5个普通奖励袋，1个不寻常奖励袋，0-1个稀有奖励袋
 2. 稀有精英怪：2-5个不寻常奖励袋，1个稀有奖励袋，0-1个史诗奖励袋
 3. 极强精英怪：2-5个稀有奖励袋，1个史诗奖励袋，0-1个传奇奖励袋
+
+* [117] `I:eliteRarity=10`
+
+* [118] `I:infernoRarity=2`
+
+* [122] `I:ultraRarity=2`
+
+修改了精英怪生成概率，每10只怪物生成一次精英怪，每2只精英管生成1只极强精英怪，每2只极强精英怪生成1只地狱精英怪
+
 
 #### 232 - ZombieAwareness(僵尸意志)_1.11.16.jar
 #### 233 - MonsterSwarm(怪物增强)_2.0.1.jar
