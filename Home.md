@@ -555,6 +555,7 @@ $ENDBAG:lootbag_Legendary
 #### 221 - deadlyworld(致命世界)_1.1.1.jar
 #### 222 - HardcoreDarkness(真实黑夜)_2.0.jar
 #### 223 - RealisticTorches(真实火把)_2.1.1.jar
+
 ### 23 - 怪物增强
 #### 231 - InfernalMobs(精英怪)_Aug_20_2021.jar
 * [45] `B:EntityWitch=true` (false -> true) 默认女巫为精英怪
