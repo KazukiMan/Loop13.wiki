@@ -567,11 +567,20 @@ $ENDBAG:lootbag_Legendary
 
 * [76] `D:EntityZombieVillager=100.0` (20 -> 100) 僵尸村民血量调整到 100 点
 
-* [97] `B:"MM_Ninja enabled"=false` (true -> false)
+* 关闭了堡垒（受伤减半），隐身，重力，忍者，重生，腐蚀，冲刺，粘性，复仇的属性
 
-* [103] `B:"MM_Sprint enabled"=false` (true -> false)
+```
+[89] B:"MM_Bulwark enabled"=false
+[91] B:"MM_Cloaking enabled"=false
+[97] B:"MM_Gravity enabled"=false
+[99] B:"MM_Ninja enabled"=false
+[102] B:"MM_Regen enabled"=false
+[103] B:"MM_Rust enabled"=false
+[105] B:"MM_Sprint enabled"=false
+[106] B:"MM_Sticky enabled"=false
+[108] B:"MM_Vengeance enabled"=false
+```
 
-* [106] `B:"MM_Vengeance enabled"=false` (true -> false)关闭了忍者、瞬移、复仇属性
 
 * [114-116]
 ```
