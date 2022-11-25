@@ -548,7 +548,26 @@ $ENDBAG:lootbag_Legendary
 
 * [74] `I:"Punish Health"=2` (-1 -> 2)死亡会减少 2 点血上限
 
+##### `scripts/211_levelhearts.zs` 取消了 心之容器碎片 和 心之容器 的一般合成
 
+```
+//==========================================================
+
+    /* 等级血量 重置合成表*/
+
+
+//==========================================================
+
+// 重置了心的合成
+recipes.removeShaped(<item:levelhearts:heart_piece>);
+recipes.removeShaped(<item:levelhearts:heart_container>);
+
+recipes.addShaped(<item:cgm:rifle>,
+    [[<levelhearts:heart_piece>,<levelhearts:heart_piece>], 
+     [<levelhearts:heart_piece>,<levelhearts:heart_piece>]]
+);
+
+```
 #### ~~212 - HungerOverhaul(饥饿改革)_1.3.3.jenkins148.jar~~
 #### ~~213 - SpiceOfLife(食物限制)_1.3.12.jar~~
 ### 22 - 世界增强
