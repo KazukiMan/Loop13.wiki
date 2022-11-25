@@ -562,7 +562,7 @@ $ENDBAG:lootbag_Legendary
 recipes.removeShaped(<item:levelhearts:heart_piece>);
 recipes.removeShaped(<item:levelhearts:heart_container>);
 
-recipes.addShaped(<item:cgm:rifle>,
+recipes.addShaped(<item:levelhearts:heart_container>,
     [[<levelhearts:heart_piece>,<levelhearts:heart_piece>], 
      [<levelhearts:heart_piece>,<levelhearts:heart_piece>]]
 );
