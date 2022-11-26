@@ -274,6 +274,193 @@ recipes.addShaped(<cgm:chain_gun>,
 //==========================================================
 ```
 
+##### `config/cgm.cfg`
+
+* [66] `D:"Head Shot Damage Multiplier"=2` 将爆头的伤害改为了2倍
+
+##### `config/cgm/guns`
+
+* `assault_rifle.json`
+```
+{
+  "General": {
+    "Max Ammo": 30,
+    "Reload Speed": 30,
+    "Projectile Count": 1,
+    "Always Spread": false,
+    "Spread": 0.0
+  },
+  "Projectile": {
+    "Damage": 20.0,
+    "Damage Falloff": false,
+    "Gravity": false,
+    "Ticks Before Removed": 10,
+    "Reduce Damage If Not Zoomed": false,
+    "Size": 0.2,
+    "Speed": 10.0
+  }
+}
+```
+* `bazooka.json`
+```
+{
+  "General": {
+    "Max Ammo": 1,
+    "Reload Speed": 1,
+    "Projectile Count": 1,
+    "Always Spread": false,
+    "Spread": 0.0
+  },
+  "Projectile": {
+    "Damage": 200.0,
+    "Damage Falloff": false,
+    "Gravity": false,
+    "Ticks Before Removed": 100,
+    "Reduce Damage If Not Zoomed": false,
+    "Size": 0.2,
+    "Speed": 2.0
+  }
+}
+```
+* `chain_gun.json`
+```
+{
+  "General": {
+    "Max Ammo": 150,
+    "Reload Speed": 150,
+    "Projectile Count": 1,
+    "Always Spread": true,
+    "Spread": 3.0
+  },
+  "Projectile": {
+    "Damage": 4.0,
+    "Damage Falloff": false,
+    "Gravity": false,
+    "Ticks Before Removed": 10,
+    "Reduce Damage If Not Zoomed": false,
+    "Size": 0.2,
+    "Speed": 10.0
+  }
+}
+```
+* `grenade_launcher.json`
+```
+{
+  "General": {
+    "Max Ammo": 1,
+    "Reload Speed": 1,
+    "Projectile Count": 1,
+    "Always Spread": false,
+    "Spread": 0.0
+  },
+  "Projectile": {
+    "Damage": 70.0,
+    "Damage Falloff": false,
+    "Gravity": true,
+    "Ticks Before Removed": 50,
+    "Reduce Damage If Not Zoomed": false,
+    "Size": 0.2,
+    "Speed": 1.0
+  }
+}
+```
+* `handgun.json`
+```
+{
+  "General": {
+    "Max Ammo": 6,
+    "Reload Speed": 6,
+    "Projectile Count": 1,
+    "Always Spread": false,
+    "Spread": 0.0
+  },
+  "Projectile": {
+    "Damage": 12.0,
+    "Damage Falloff": true,
+    "Gravity": false,
+    "Ticks Before Removed": 10,
+    "Reduce Damage If Not Zoomed": false,
+    "Size": 0.2,
+    "Speed": 10.0
+  }
+}
+```
+* `machine_pistol.json`
+```
+{
+  "General": {
+    "Max Ammo": 50,
+    "Reload Speed": 50,
+    "Projectile Count": 1,
+    "Always Spread": false,
+    "Spread": 4.0
+  },
+  "Projectile": {
+    "Damage": 4.0,
+    "Damage Falloff": false,
+    "Gravity": false,
+    "Ticks Before Removed": 10,
+    "Reduce Damage If Not Zoomed": false,
+    "Size": 0.2,
+    "Speed": 10.0
+  }
+}
+```
+* `rifle.json`
+```
+{
+  "General": {
+    "Max Ammo": 10,
+    "Reload Speed": 10,
+    "Projectile Count": 1,
+    "Always Spread": false,
+    "Spread": 0.0
+  },
+  "Projectile": {
+    "Damage": 30.0,
+    "Damage Falloff": false,
+    "Gravity": true,
+    "Ticks Before Removed": 10,
+    "Reduce Damage If Not Zoomed": true,
+    "Size": 0.0625,
+    "Speed": 15.0
+  }
+}
+```
+* `shotgun.json`
+```
+{
+  "General": {
+    "Max Ammo": 10,
+    "Reload Speed": 1,
+    "Projectile Count": 5,
+    "Always Spread": true,
+    "Spread": 8.0
+  },
+  "Projectile": {
+    "Damage": 18.0,
+    "Damage Falloff": true,
+    "Gravity": false,
+    "Ticks Before Removed": 3,
+    "Reduce Damage If Not Zoomed": false,
+    "Size": 1.0,
+    "Speed": 10.0
+  }
+}
+```
+修改枪械伤害如下：
+
+|枪械名称|子弹数|装弹数|伤害|
+|---|---|---|---|
+|步枪|30|30|20|
+|火箭筒|1|1|200|
+|机关枪|150|150|4|
+|榴弹发射器|1|1|70|
+|手枪|6|6|12|
+|冲锋枪|50|50|4|
+|狙击枪|10|10|30|
+|霰弹枪|10|1|18|
+
 #### 203 - LootBags(史诗垃圾袋)_2.5.8.5.jar
 ##### 重写了 `Lootbags_BagConfig.cfg`
 ```
